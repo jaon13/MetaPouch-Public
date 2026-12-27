@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "latest_version": "0.1.0",
+  "store_url": "ms-windows-store://pdp/?productid=9N3NNPJR0C6P",
+  "release_url": "https://github.com/jaon13/MetaPouch-Public/releases/latest",
+  "ads": [
+    {
+      "id": "sponsor_slot_open",
+      "url": "https://github.com/jaon13/MetaPouch-Public/issues",
+      "speech": {
+        "ko": "저기요~! 여기 광고 달아보실래요?",
+        "en": "Hey! Want to feature your brand here?",
+        "zh": "嗨~ 想在这里展示您的品牌吗？",
+        "ja": "ねえねえ！ここに広告出しませんか？",
+        "es": "¡Hola! ¿Tu marca aquí?"
+      },
+      "panel_title": {
+        "ko": "광고 문의",
+        "en": "Sponsor",
+        "zh": "广告招商",
+        "ja": "広告募集中",
+        "es": "Anúnciate"
+      },
+      "panel_sub": {
+        "ko": "AD · SPONSOR",
+        "en": "AD · SLOT",
+        "zh": "AD · SPONSOR",
+        "ja": "AD · SPONSOR",
+        "es": "AD · SLOT"
+      }
+    },
+    {
+      "id": "clean_offline_slot",
+      "url": "https://github.com/jaon13/MetaPouch-Public/issues",
+      "speech": {
+        "ko": "추적 없는 100% 클린 자리예요!",
+        "en": "100% tracking-free clean placement!",
+        "zh": "无追踪 100% 纯净展示位！",
+        "ja": "追跡なしのクリーンな枠ですよ！",
+        "es": "¡Espacio limpio 100% sin rastreo!"
+      },
+      "panel_title": {
+        "ko": "제휴 환영",
+        "en": "Partner",
+        "zh": "欢迎合作",
+        "ja": "提携歓迎",
+        "es": "Socio"
+      },
+      "panel_sub": {
+        "ko": "CLEAN SLOT",
+        "en": "CLEAN SLOT",
+        "zh": "CLEAN SLOT",
+        "ja": "CLEAN SLOT",
+        "es": "CLEAN SLOT"
+      }
+    },
+    {
+      "id": "free_for_all_and_pro",
+      "url": "https://github.com/jaon13/MetaPouch-Public/issues",
+      "speech": {
+        "ko": "전 기업 무료! 스폰서·Pro 문의 환영!",
+        "en": "Free for all! Sponsors & Pro welcome!",
+        "zh": "企业全免费！欢迎赞助与 Pro 咨询！",
+        "ja": "法人も完全無料！協賛・Pro相談受付中！",
+        "es": "¡Gratis para todos! Patrocinios y Pro"
+      },
+      "panel_title": {
+        "ko": "스폰서·Pro",
+        "en": "Sponsor",
+        "zh": "赞助·Pro",
+        "ja": "協賛・Pro",
+        "es": "Sponsor"
+      },
+      "panel_sub": {
+        "ko": "SPONSOR · PRO",
+        "en": "SPONSOR · PRO",
+        "zh": "SPONSOR · PRO",
+        "ja": "SPONSOR · PRO",
+        "es": "SPONSOR · PRO"
+      }
+    }
+  ]
+}
