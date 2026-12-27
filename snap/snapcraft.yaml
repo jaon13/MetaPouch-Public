@@ -1,0 +1,54 @@
+name: meta-pouch
+base: core24
+version: '0.1.0'
+title: Meta-Pouch
+summary: Fast, local-first archive manager and encryptor
+description: |
+  Meta-Pouch is a fast, local-first desktop archive manager and encryption
+  utility supporting MPCH, ZIP, 7z, TAR, GZIP, BZIP2, XZ, ZSTD, RAR, ISO,
+  CAB, LZH, AR, and DEB formats.
+
+  Free for personal, student, non-profit, all business (including large
+  enterprises), and government use. Zero third-party ad SDKs and zero
+  telemetry. An optional Pro plan may be offered for ad-free builds and
+  enterprise support.
+grade: stable
+confinement: strict
+license: Proprietary
+icon: snap/gui/icon.png
+website: https://github.com/jaon13/MetaPouch-Public
+issues: https://github.com/jaon13/MetaPouch-Public/issues
+
+platforms:
+  amd64:
+
+apps:
+  meta-pouch:
+    command: bin/metapouch-gui
+    extensions: [gnome]
+    desktop: share/applications/io.github.jaon13.MetaPouch.desktop
+    plugs:
+      - home
+      - removable-media
+      - network
+  cli:
+    command: bin/metapouch
+    plugs:
+      - home
+      - removable-media
+
+parts:
+  metapouch:
+    plugin: dump
+    source: https://github.com/jaon13/MetaPouch-Public/releases/download/v0.1.0/Meta-Pouch-0.1.0-linux-x86_64.tar.gz
+    source-type: tar
+    stage-packages:
+      - curl
+    override-build: |
+      set -e
+      craftctl default
+      DESKTOP="$CRAFT_PART_INSTALL/share/applications/io.github.jaon13.MetaPouch.desktop"
+      if [ -f "$DESKTOP" ]; then
+        sed -i 's|^Exec=.*|Exec=meta-pouch %F|' "$DESKTOP"
+        sed -i 's|^Icon=.*|Icon=${SNAP}/meta/gui/icon.png|' "$DESKTOP"
+      fi

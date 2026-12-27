@@ -24,7 +24,7 @@ _Last updated: 2026-12-27_
 - 추후 필요 시 **광고 제거**, **기업용 오프라인 MSI/MSIX 배포 패키지**, **세금계산서 발급**, **우선 기술 지원(SLA)**을 포함하는 **Meta-Pouch Pro** 유료 옵션을 선택적으로 제공할 수 있습니다. Pro 구매는 완전히 선택 사항입니다.
 
 ### 3. 제한 사항
-저작권자의 사전 서면 동의 없이 다음 행위를 금지합니다.
+저작권자의 사전 서면 동의 없이 다음 행위를 금지합니다. (단, 공식 앱스토어 — **Microsoft Store, Snap Store, Flathub** — 및 공식 `MetaPouch-Public` 릴리스를 통한 미변조 공식 패키지의 배포·설치는 명시적으로 허가됩니다.)
 - 소프트웨어의 무단 재배포, 유료 판매, 대여 또는 제3자 상용 제품 내 무단 번들링
 - 관련 법령이 허용하는 범위를 초과하는 역공학(리버스 엔지니어링), 디컴파일, 디스어셈블
 - 소프트웨어에 포함된 저작권 고지, 상표, 라이선스 파일(`LICENSE-COMMERCIAL.md`, `THIRD_PARTY_NOTICES.txt`)의 제거 또는 변조
@@ -61,7 +61,7 @@ No paid corporate seat license is required to deploy or use Meta-Pouch at work.
 - An optional paid **Meta-Pouch Pro** plan may be offered separately for organizations requesting **ad-free builds**, **offline MSI/MSIX deployment packages**, formal invoicing, or priority technical support (SLA). Purchasing Pro is strictly optional.
 
 ### 3. Restrictions
-Without prior written permission from the copyright holder, you may not:
+Without prior written permission from the copyright holder, you may not (provided that redistribution and installation of unmodified official packages via official app stores — **Microsoft Store, Snap Store, Flathub** — and official `MetaPouch-Public` releases is expressly authorized):
 - Redistribute, resell, rent, or bundle the Software in third-party commercial products
 - Reverse engineer, decompile, or disassemble the Software except where expressly permitted by applicable law
 - Remove or alter any copyright notice, trademark, or bundled license file (`LICENSE-COMMERCIAL.md`, `THIRD_PARTY_NOTICES.txt`)
