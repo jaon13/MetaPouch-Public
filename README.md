@@ -7,7 +7,7 @@
 - **Linux 공식 릴리스 (`v0.1.0` — `.tar.gz` / `.deb` / `.AppImage`)**: [Releases](https://github.com/jaon13/MetaPouch-Public/releases/tag/v0.1.0)
 - **개인정보처리방침 (Privacy Policy)**: [`PRIVACY.md`](PRIVACY.md)
 - **라이선스 (EULA / Freeware Policy)**: [`LICENSE-COMMERCIAL.md`](LICENSE-COMMERCIAL.md)
-- **광고 · 스폰서 · 선택적 Pro 문의**: [GitHub Issues](https://github.com/jaon13/MetaPouch-Public/issues)
+- **광고 · 스폰서 문의**: [GitHub Issues](https://github.com/jaon13/MetaPouch-Public/issues)
 - **업데이트 / 직접 스폰서 피드 (JSON)**: [`feed/metapouch_feed.json`](feed/metapouch_feed.json)
 
 ---
@@ -21,7 +21,7 @@ This lightweight public repository hosts only public legal documents, inquiry ch
 - **Linux Releases (`v0.1.0` — `.tar.gz` / `.deb` / `.AppImage`)**: [Releases](https://github.com/jaon13/MetaPouch-Public/releases/tag/v0.1.0)
 - **Privacy Policy**: [`PRIVACY.md`](PRIVACY.md)
 - **License (EULA / Freeware Policy)**: [`LICENSE-COMMERCIAL.md`](LICENSE-COMMERCIAL.md)
-- **Sponsorship & Optional Pro Inquiries**: [GitHub Issues](https://github.com/jaon13/MetaPouch-Public/issues)
+- **Sponsorship & Ad Inquiries**: [GitHub Issues](https://github.com/jaon13/MetaPouch-Public/issues)
 - **Update & Direct-Sponsor Feed (JSON)**: [`feed/metapouch_feed.json`](feed/metapouch_feed.json)
 
-> Meta-Pouch uses zero third-party ad SDKs, zero cookies, and zero telemetry. Optional read-only HTTPS feed checks can be toggled anytime in **Modules** settings.
+> Meta-Pouch uses zero third-party ad SDKs, zero cookies, and zero telemetry. Direct sponsor cards appear only inside the main window, and turning the toggle OFF in **Modules** disables both remote feed checks and sponsor display.

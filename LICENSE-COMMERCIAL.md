@@ -19,9 +19,9 @@ _Last updated: 2026-12-27_
 
 별도의 유료 기업 라이선스 구매 없이 자유롭게 설치하여 업무에 사용하실 수 있습니다.
 
-### 2. 운영 모델 및 선택적 Pro 옵션
+### 2. 운영 모델
 - Meta-Pouch는 외부 광고 SDK·쿠키·추적 코드가 전혀 없는 **매타피(Metapy) 직접 스폰서·광고**(기본 1시간 쿨다운, 회당 15초 이내 짧은 안내)로 운영됩니다.
-- 추후 필요 시 **광고 제거**, **기업용 오프라인 MSI/MSIX 배포 패키지**, **세금계산서 발급**, **우선 기술 지원(SLA)**을 포함하는 **Meta-Pouch Pro** 유료 옵션을 선택적으로 제공할 수 있습니다. Pro 구매는 완전히 선택 사항입니다.
+- 스폰서 안내는 **메인 Meta-Pouch 창 내부에서만** 표시되며(탐색기 오버레이 미노출), 모듈 설정에서 **"업데이트 · 스폰서 자동 갱신"**을 끄면 원격 피드 조회와 스폰서 표시가 모두 중단됩니다.
 
 ### 3. 제한 사항
 저작권자의 사전 서면 동의 없이 다음 행위를 금지합니다. (단, 공식 앱스토어 — **Microsoft Store, Snap Store, Flathub** — 및 공식 `MetaPouch-Public` 릴리스를 통한 미변조 공식 패키지의 배포·설치는 명시적으로 허가됩니다.)
@@ -35,10 +35,10 @@ _Last updated: 2026-12-27_
 ### 5. 보증 부인 및 책임 제한
 본 소프트웨어는 **"있는 그대로(AS-IS)"** 제공되며, 상품성·특정 목적 적합성·비침해성을 포함한 어떠한 명시적 또는 묵시적 보증도 하지 않습니다. 관련 법령이 허용하는 최대 범위 내에서 저작권자는 소프트웨어 사용 또는 사용 불가로 인한 직접적·간접적·부수적·결과적 손해(데이터 손실 포함)에 대해 책임을 지지 않습니다.
 
-### 6. 스폰서 · 광고 · Pro 옵션 문의
+### 6. 스폰서 · 광고 문의
 - **발행자**: 김제언 (`Meta-Pouch`)
 - **Microsoft Store ID**: `9N3NNPJR0C6P`
-- **문의**: [GitHub Issues](https://github.com/jaon13/MetaPouch-Public/issues) (추적 없는 직접 스폰서·제휴 광고 및 선택적 광고 제거/기술 지원 Pro 옵션 문의)
+- **문의**: [GitHub Issues](https://github.com/jaon13/MetaPouch-Public/issues) (추적 없는 직접 스폰서·제휴 광고 및 피드백 문의)
 
 ---
 
@@ -56,9 +56,9 @@ You may install and use the Software **completely free of charge**, regardless o
 
 No paid corporate seat license is required to deploy or use Meta-Pouch at work.
 
-### 2. Sustainability & Optional Pro Plan
+### 2. Sustainability
 - Meta-Pouch is supported by brief, **tracking-free direct Metapy sponsorships** (default 1-hour cooldown, ≤15 seconds per appearance, zero third-party ad SDKs).
-- An optional paid **Meta-Pouch Pro** plan may be offered separately for organizations requesting **ad-free builds**, **offline MSI/MSIX deployment packages**, formal invoicing, or priority technical support (SLA). Purchasing Pro is strictly optional.
+- Sponsor notices appear **only inside the main Meta-Pouch window** (never in the Explorer overlay). Turning off **"Auto-check updates & sponsor slot"** in Modules settings disables both remote feed requests and sponsor notices.
 
 ### 3. Restrictions
 Without prior written permission from the copyright holder, you may not (provided that redistribution and installation of unmodified official packages via official app stores — **Microsoft Store, Snap Store, Flathub** — and official `MetaPouch-Public` releases is expressly authorized):
@@ -72,7 +72,7 @@ The Software incorporates third-party open-source libraries under permissive lic
 ### 5. Disclaimer of Warranty & Limitation of Liability
 The Software is provided **"AS IS"**, without warranty of any kind, express or implied, including but not limited to merchantability, fitness for a particular purpose, and non-infringement. To the maximum extent permitted by applicable law, the copyright holder shall not be liable for any direct, indirect, incidental, special, or consequential damages (including loss of data) arising from the use of or inability to use the Software.
 
-### 6. Sponsorship, Ads & Optional Pro Inquiries
+### 6. Sponsorship & Ad Inquiries
 - **Publisher**: 김제언 (`Meta-Pouch`)
 - **Microsoft Store ID**: `9N3NNPJR0C6P`
-- **Contact**: [GitHub Issues](https://github.com/jaon13/MetaPouch-Public/issues) (tracking-free direct sponsorships and optional ad-free / enterprise support Pro plans)
+- **Contact**: [GitHub Issues](https://github.com/jaon13/MetaPouch-Public/issues) (tracking-free direct sponsorships and feedback)

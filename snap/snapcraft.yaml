@@ -10,8 +10,7 @@ description: |
 
   Free for personal, student, non-profit, all business (including large
   enterprises), and government use. Zero third-party ad SDKs and zero
-  telemetry. An optional Pro plan may be offered for ad-free builds and
-  enterprise support.
+  telemetry.
 grade: stable
 confinement: strict
 license: Proprietary

@@ -55,28 +55,28 @@
       }
     },
     {
-      "id": "free_for_all_and_pro",
+      "id": "free_for_all_sponsor",
       "url": "https://github.com/jaon13/MetaPouch-Public/issues",
       "speech": {
-        "ko": "전 기업 무료! 스폰서·Pro 문의 환영!",
-        "en": "Free for all! Sponsors & Pro welcome!",
-        "zh": "企业全免费！欢迎赞助与 Pro 咨询！",
-        "ja": "法人も完全無料！協賛・Pro相談受付中！",
-        "es": "¡Gratis para todos! Patrocinios y Pro"
+        "ko": "전 기업 무료! 스폰서·제휴 문의 환영!",
+        "en": "Free for all! Sponsors & partners welcome!",
+        "zh": "企业全免费！欢迎赞助与合作咨询！",
+        "ja": "法人も完全無料！協賛・提携相談受付中！",
+        "es": "¡Gratis para todos! Patrocinios bienvenidos"
       },
       "panel_title": {
-        "ko": "스폰서·Pro",
+        "ko": "스폰서 문의",
         "en": "Sponsor",
-        "zh": "赞助·Pro",
-        "ja": "協賛・Pro",
-        "es": "Sponsor"
+        "zh": "赞助合作",
+        "ja": "協賛相談",
+        "es": "Patrocinio"
       },
       "panel_sub": {
-        "ko": "SPONSOR · PRO",
-        "en": "SPONSOR · PRO",
-        "zh": "SPONSOR · PRO",
-        "ja": "SPONSOR · PRO",
-        "es": "SPONSOR · PRO"
+        "ko": "AD · SPONSOR",
+        "en": "AD · SLOT",
+        "zh": "AD · SPONSOR",
+        "ja": "AD · SPONSOR",
+        "es": "AD · SLOT"
       }
     }
   ]
